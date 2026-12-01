@@ -1,6 +1,6 @@
 {
   "name": "@spark4444/better-date-js",
-  "version": "1.5.1",
+  "version": "1.6.0",
   "description": "An improved version of the JavaScript Date class with improved formatting.",
   "main": "src/BetterDate.js",
   "readme": "BetterDate.md",
